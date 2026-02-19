@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JobFinder App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <h1>💼 JobFinder</h1>
+    <p>Search your dream job instantly</p>
+  </header>
+
+  <section class="search-box">
+    <input type="text" id="keyword" placeholder="Job title (e.g., Developer)" />
+    <input type="text" id="location" placeholder="Location (e.g., India)" />
+    <button onclick="searchJobs()">Search Jobs</button>
+  </section>
+
+  <main class="jobs" id="jobs"></main>
+
+  <p class="error" id="error"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
